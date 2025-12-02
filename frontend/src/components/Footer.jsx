@@ -71,33 +71,33 @@ const Footer = () => {
             </ul>
           </div>
 
-          {/* Resources */}
+          {/* Services */}
           <div>
-            <h3 className="text-lg font-bold mb-4">Recursos</h3>
+            <h3 className="text-lg font-bold mb-4">Serviços</h3>
             <ul className="space-y-2">
               <li>
                 <a href="#" className="text-gray-400 hover:text-orange-500 transition-colors duration-200">
-                  Blog
+                  Aulas Particulares
                 </a>
               </li>
               <li>
                 <a href="#" className="text-gray-400 hover:text-orange-500 transition-colors duration-200">
-                  Materiais Gratuitos
+                  Preparação DELE
                 </a>
               </li>
               <li>
                 <a href="#" className="text-gray-400 hover:text-orange-500 transition-colors duration-200">
-                  Perguntas Frequentes
+                  Espanhol para Negócios
                 </a>
               </li>
               <li>
                 <a href="#" className="text-gray-400 hover:text-orange-500 transition-colors duration-200">
-                  Política de Privacidade
+                  Conversação
                 </a>
               </li>
               <li>
-                <a href="#" className="text-gray-400 hover:text-orange-500 transition-colors duration-200">
-                  Termos de Uso
+                <a href={teacherInfo.superprof} target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-orange-500 transition-colors duration-200">
+                  Perfil Superprof
                 </a>
               </li>
             </ul>
@@ -109,11 +109,15 @@ const Footer = () => {
             <ul className="space-y-3">
               <li className="flex items-start space-x-3">
                 <Mail className="text-orange-500 flex-shrink-0 mt-1" size={20} />
-                <span className="text-gray-400">contato@espanholpro.com</span>
+                <a href={`mailto:${teacherInfo.email}`} className="text-gray-400 hover:text-orange-500 transition-colors break-all">
+                  {teacherInfo.email}
+                </a>
               </li>
               <li className="flex items-start space-x-3">
                 <Phone className="text-orange-500 flex-shrink-0 mt-1" size={20} />
-                <span className="text-gray-400">+55 (11) 1234-5678</span>
+                <a href={`tel:${teacherInfo.phone}`} className="text-gray-400 hover:text-orange-500 transition-colors">
+                  {teacherInfo.phone}
+                </a>
               </li>
               <li className="flex items-start space-x-3">
                 <MapPin className="text-orange-500 flex-shrink-0 mt-1" size={20} />
