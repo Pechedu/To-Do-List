@@ -1,5 +1,6 @@
 import React from 'react';
 import { Facebook, Instagram, Twitter, Youtube, Mail, Phone, MapPin } from 'lucide-react';
+import { teacherInfo } from '../mock';
 
 const Footer = () => {
   const scrollToSection = (id) => {
@@ -20,7 +21,7 @@ const Footer = () => {
               <span className="text-2xl font-bold text-emerald-500">Pro</span>
             </div>
             <p className="text-gray-400 mb-4">
-              Transformando vidas através do ensino de espanhol de qualidade e acessível.
+              Aulas particulares de espanhol com metodologia personalizada e foco em resultados.
             </p>
             <div className="flex space-x-4">
               <a href="#" className="text-gray-400 hover:text-orange-500 transition-colors duration-200">
