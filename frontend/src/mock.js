@@ -77,28 +77,28 @@ export const testimonials = [
     role: "Executiva de Negócios",
     avatar: "MS",
     rating: 5,
-    text: "Este curso transformou minha carreira! Consegui uma promoção depois de me tornar fluente em espanhol. Os professores são incríveis e a metodologia realmente funciona."
+    text: "As aulas com o Pedro transformaram minha carreira! A atenção individualizada me fez progredir muito mais rápido. Consegui fechar negócios importantes na América Latina!"
   },
   {
     name: "João Santos",
     role: "Estudante Universitário",
     avatar: "JS",
     rating: 5,
-    text: "Sempre quis aprender espanhol e este curso tornou isso possível. As aulas de conversação me deram confiança para falar sem medo. Recomendo muito!"
+    text: "Sempre tive dificuldade em idiomas, mas o Pedro tem uma didática incrível. As aulas personalizadas fizeram toda a diferença. Hoje me sinto confiante para conversar em espanhol!"
   },
   {
     name: "Ana Oliveira",
     role: "Viajante",
     avatar: "AO",
     rating: 5,
-    text: "Planejando uma viagem pela América Latina, este curso foi essencial. Aprendi não só o idioma, mas também sobre a cultura. Simplesmente perfeito!"
+    text: "Preparei minha viagem pela Espanha com as aulas do Pedro. Ele adaptou todo o conteúdo para situações reais de viagem. Foi essencial para aproveitar ao máximo minha experiência!"
   },
   {
     name: "Carlos Mendes",
     role: "Empreendedor",
     avatar: "CM",
     rating: 5,
-    text: "A flexibilidade do curso online permitiu que eu estudasse mesmo com uma agenda lotada. Em 6 meses já estava negociando com clientes na Espanha!"
+    text: "A flexibilidade de horários foi perfeita para minha agenda de CEO. O Pedro sempre encontra um jeito de encaixar as aulas. Em poucos meses já estava negociando em espanhol!"
   }
 ];
 
