@@ -10,14 +10,14 @@ import {
 
 const Course = () => {
   return (
-    <section id="course" className="py-20 bg-gradient-to-br from-gray-50 to-white">
+    <section id="course" className="py-20 bg-white">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
-            Estrutura do Curso
+            Metodologia de Ensino
           </h2>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-            Seis níveis baseados no Quadro Comum Europeu de Referência (QCER)
+            Todos os níveis do QCER, do iniciante ao avançado
           </p>
         </div>
 
