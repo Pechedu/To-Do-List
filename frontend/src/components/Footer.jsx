@@ -49,18 +49,18 @@ const Footer = () => {
                 </button>
               </li>
               <li>
+                <button onClick={() => scrollToSection('about')} className="text-gray-400 hover:text-orange-500 transition-colors duration-200">
+                  Sobre o Professor
+                </button>
+              </li>
+              <li>
                 <button onClick={() => scrollToSection('benefits')} className="text-gray-400 hover:text-orange-500 transition-colors duration-200">
                   Benefícios
                 </button>
               </li>
               <li>
                 <button onClick={() => scrollToSection('course')} className="text-gray-400 hover:text-orange-500 transition-colors duration-200">
-                  Estrutura do Curso
-                </button>
-              </li>
-              <li>
-                <button onClick={() => scrollToSection('test')} className="text-gray-400 hover:text-orange-500 transition-colors duration-200">
-                  Teste de Nivelamento
+                  Metodologia
                 </button>
               </li>
               <li>
