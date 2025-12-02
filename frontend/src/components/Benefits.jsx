@@ -52,16 +52,16 @@ const Benefits = () => {
         <div className="mt-20 relative rounded-2xl overflow-hidden shadow-2xl">
           <img
             src="https://images.unsplash.com/photo-1589395937658-0557e7d89fad"
-            alt="Aprendizado em grupo"
+            alt="Aulas particulares"
             className="w-full h-[400px] object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-orange-900/80 to-transparent flex items-center">
             <div className="px-12 max-w-2xl">
               <h3 className="text-3xl lg:text-4xl font-bold text-white mb-4">
-                Aprenda com os Melhores Professores
+                Metodologia Personalizada
               </h3>
               <p className="text-xl text-white/90">
-                Nossa equipe de professores nativos traz experiência real e cultural autêntica para cada aula
+                Cada aula é planejada especialmente para você, focando em suas necessidades e objetivos específicos
               </p>
             </div>
           </div>
