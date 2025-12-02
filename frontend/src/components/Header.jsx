@@ -59,20 +59,20 @@ const Header = () => {
             <button onClick={() => scrollToSection('hero')} className="text-gray-700 hover:text-orange-600 transition-colors font-medium text-left">
               Início
             </button>
+            <button onClick={() => scrollToSection('about')} className="text-gray-700 hover:text-orange-600 transition-colors font-medium text-left">
+              Sobre o Professor
+            </button>
             <button onClick={() => scrollToSection('benefits')} className="text-gray-700 hover:text-orange-600 transition-colors font-medium text-left">
               Benefícios
             </button>
             <button onClick={() => scrollToSection('course')} className="text-gray-700 hover:text-orange-600 transition-colors font-medium text-left">
-              Curso
-            </button>
-            <button onClick={() => scrollToSection('test')} className="text-gray-700 hover:text-orange-600 transition-colors font-medium text-left">
-              Teste de Nível
+              Metodologia
             </button>
             <button onClick={() => scrollToSection('testimonials')} className="text-gray-700 hover:text-orange-600 transition-colors font-medium text-left">
               Depoimentos
             </button>
-            <Button onClick={() => scrollToSection('test')} className="bg-orange-600 hover:bg-orange-700 text-white w-full">
-              Comece Agora
+            <Button onClick={() => window.open('https://www.superprof.com.br/ola-sou-pedro-seu-futuro-professor-espanhol-graduado-administracao-pela-mackenzie-segunda-graduacao-letras-pelo.html', '_blank')} className="bg-orange-600 hover:bg-orange-700 text-white w-full">
+              Agendar Aula
             </Button>
           </nav>
         )}
