@@ -1,10 +1,11 @@
 import React from 'react';
 import { Button } from './ui/button';
-import { ArrowRight, Play } from 'lucide-react';
+import { ArrowRight, Play, ExternalLink } from 'lucide-react';
+import { teacherInfo } from '../mock';
 
 const Hero = () => {
-  const scrollToTest = () => {
-    const element = document.getElementById('test');
+  const scrollToAbout = () => {
+    const element = document.getElementById('about');
     if (element) {
       element.scrollIntoView({ behavior: 'smooth' });
     }
@@ -24,48 +25,54 @@ const Hero = () => {
           <div className="space-y-8">
             <div className="inline-block">
               <span className="bg-orange-100 text-orange-700 px-4 py-2 rounded-full text-sm font-semibold">
-                🌟 Curso Online de Espanhol
+                🎓 Aulas Particulares de Espanhol
               </span>
             </div>
 
             <h1 className="text-5xl lg:text-6xl font-bold leading-tight">
-              <span className="text-gray-900">Domine o Espanhol</span>
+              <span className="text-gray-900">Aprenda Espanhol</span>
               <br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-600 to-amber-600">
-                e Abra as Portas
+                com Aulas Personalizadas
               </span>
-              <br />
-              <span className="text-gray-900">do Mundo!</span>
             </h1>
 
             <p className="text-xl text-gray-600 leading-relaxed">
-              Curso Online Flexível, Focado em Conversação e Certificado com Padrão Internacional.
+              Metodologia focada em conversação, adaptada ao seu ritmo. Professor graduado com experiência comprovada.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4">
               <Button
-                onClick={scrollToTest}
+                onClick={() => window.open(teacherInfo.superprof, '_blank')}
                 size="lg"
                 className="bg-orange-600 hover:bg-orange-700 text-white px-8 py-6 text-lg font-semibold shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-200"
               >
-                Faça Seu Teste de Nivelamento Gratuito
-                <ArrowRight className="ml-2" size={20} />
+                Agendar Primeira Aula Grátis
+                <ExternalLink className="ml-2" size={20} />
+              </Button>
+              <Button
+                onClick={scrollToAbout}
+                size="lg"
+                variant="outline"
+                className="border-2 border-orange-600 text-orange-600 hover:bg-orange-50 px-8 py-6 text-lg font-semibold"
+              >
+                Conhecer o Professor
               </Button>
             </div>
 
             {/* Stats */}
             <div className="grid grid-cols-3 gap-6 pt-8 border-t border-gray-200">
               <div>
-                <div className="text-3xl font-bold text-orange-600">10k+</div>
+                <div className="text-3xl font-bold text-orange-600">100+</div>
                 <div className="text-sm text-gray-600">Alunos</div>
               </div>
               <div>
-                <div className="text-3xl font-bold text-orange-600">95%</div>
-                <div className="text-sm text-gray-600">Satisfação</div>
+                <div className="text-3xl font-bold text-orange-600">5★</div>
+                <div className="text-sm text-gray-600">Avaliação</div>
               </div>
               <div>
-                <div className="text-3xl font-bold text-orange-600">6</div>
-                <div className="text-sm text-gray-600">Níveis</div>
+                <div className="text-3xl font-bold text-orange-600">A1-C2</div>
+                <div className="text-sm text-gray-600">Todos Níveis</div>
               </div>
             </div>
           </div>
