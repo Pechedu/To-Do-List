@@ -1,31 +1,40 @@
 // Mock data for Spanish Course Landing Page
 
+export const teacherInfo = {
+  name: "Pedro Cherobim",
+  title: "Professor de Espanhol",
+  education: "Graduado em Administração pela Mackenzie e segunda graduação em Letras",
+  superprof: "https://www.superprof.com.br/ola-sou-pedro-seu-futuro-professor-espanhol-graduado-administracao-pela-mackenzie-segunda-graduacao-letras-pelo.html",
+  phone: "+55 (11) 93099-8159",
+  email: "Pedro.cherobim95@gmail.com"
+};
+
 export const courseInfo = {
-  title: "Domine o Espanhol e Abra as Portas do Mundo!",
-  subtitle: "Curso Online Flexível, Focado em Conversação e Certificado com Padrão Internacional.",
+  title: "Aprenda Espanhol com Aulas Particulares Personalizadas!",
+  subtitle: "Aulas individuais focadas em conversação, com metodologia adaptada ao seu ritmo e objetivos.",
   videoPlaceholder: "https://www.youtube.com/embed/dQw4w9WgXcQ"
 };
 
 export const benefits = [
   {
-    icon: "Zap",
-    title: "Metodologia Acelerada",
-    description: "Aprenda espanhol de forma rápida e eficiente com nossa metodologia comprovada."
+    icon: "User",
+    title: "Aulas Personalizadas",
+    description: "Metodologia adaptada ao seu nível, objetivos e estilo de aprendizado."
   },
   {
-    icon: "Users",
-    title: "Professores Nativos",
-    description: "Aulas ministradas por professores nativos com experiência internacional."
-  },
-  {
-    icon: "Clock",
-    title: "Acesso 24/7",
-    description: "Estude quando e onde quiser, no seu próprio ritmo."
+    icon: "Calendar",
+    title: "Horários Flexíveis",
+    description: "Agende suas aulas nos horários que melhor se encaixam na sua rotina."
   },
   {
     icon: "MessageCircle",
-    title: "Aulas de Conversação",
-    description: "Pratique conversação em grupos pequenos com foco na fluência."
+    title: "Foco em Conversação",
+    description: "Pratique conversação desde a primeira aula para ganhar fluência rapidamente."
+  },
+  {
+    icon: "Target",
+    title: "Resultados Rápidos",
+    description: "Atenção individual garante progresso mais rápido e efetivo."
   }
 ];
 
