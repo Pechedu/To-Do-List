@@ -58,19 +58,16 @@ const Course = () => {
         {/* CTA Section */}
         <div className="mt-16 bg-gradient-to-r from-orange-600 to-amber-600 rounded-2xl p-8 lg:p-12 shadow-2xl text-center">
           <h3 className="text-3xl lg:text-4xl font-bold text-white mb-4">
-            Comece Sua Jornada Hoje!
+            Pronto para Começar?
           </h3>
           <p className="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
-            Descubra seu nível atual e receba um plano personalizado de estudos
+            Agende sua primeira aula experimental gratuita e descubra como posso ajudá-lo
           </p>
           <button
-            onClick={() => {
-              const element = document.getElementById('test');
-              if (element) element.scrollIntoView({ behavior: 'smooth' });
-            }}
+            onClick={() => window.open('https://www.superprof.com.br/ola-sou-pedro-seu-futuro-professor-espanhol-graduado-administracao-pela-mackenzie-segunda-graduacao-letras-pelo.html', '_blank')}
             className="bg-white text-orange-600 hover:bg-gray-50 px-8 py-4 rounded-xl font-bold text-lg shadow-xl transform hover:scale-105 transition-all duration-200"
           >
-            Fazer Teste de Nivelamento
+            Agendar Aula Grátis
           </button>
         </div>
       </div>
