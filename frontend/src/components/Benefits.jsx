@@ -1,12 +1,12 @@
 import React from 'react';
-import { Zap, Users, Clock, MessageCircle } from 'lucide-react';
+import { User, Calendar, MessageCircle, Target } from 'lucide-react';
 import { benefits } from '../mock';
 
 const iconMap = {
-  Zap: Zap,
-  Users: Users,
-  Clock: Clock,
-  MessageCircle: MessageCircle
+  User: User,
+  Calendar: Calendar,
+  MessageCircle: MessageCircle,
+  Target: Target
 };
 
 const Benefits = () => {
