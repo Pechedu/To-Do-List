@@ -131,17 +131,14 @@ const Footer = () => {
         <div className="border-t border-gray-800 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <p className="text-gray-400 text-sm mb-4 md:mb-0">
-              © {new Date().getFullYear()} EspañolPro. Todos os direitos reservados.
+              © {new Date().getFullYear()} Pedro Cherobim - Professor de Espanhol. Todos os direitos reservados.
             </p>
             <div className="flex space-x-6">
-              <a href="#" className="text-gray-400 hover:text-orange-500 text-sm transition-colors duration-200">
-                Política de Privacidade
+              <a href={teacherInfo.superprof} target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-orange-500 text-sm transition-colors duration-200">
+                Perfil Superprof
               </a>
-              <a href="#" className="text-gray-400 hover:text-orange-500 text-sm transition-colors duration-200">
-                Termos de Serviço
-              </a>
-              <a href="#" className="text-gray-400 hover:text-orange-500 text-sm transition-colors duration-200">
-                Cookies
+              <a href={`mailto:${teacherInfo.email}`} className="text-gray-400 hover:text-orange-500 text-sm transition-colors duration-200">
+                Contato
               </a>
             </div>
           </div>
