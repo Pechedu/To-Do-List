@@ -15,10 +15,10 @@ const Benefits = () => {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
-            Por Que Escolher Nosso Curso?
+            Por Que Escolher Aulas Particulares?
           </h2>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-            Oferecemos uma experiência de aprendizado única com metodologia comprovada
+            Atenção individualizada para resultados mais rápidos e efetivos
           </p>
         </div>
 
